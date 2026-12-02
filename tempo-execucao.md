@@ -1,10 +1,49 @@
-# Estimativa de Tempo de Execução — Luminária Japonesa (Curso Presencial)
+# Estimativa de Tempo de Execução: Luminária Japonesa (Curso Presencial)
 
-> **Status:** Parcial (Etapa 1 — Pernas). Será atualizado conforme as próximas etapas forem detalhadas.
+> Status: completo (Etapas 1 a 9 + Resumo Geral).
 
-Os tempos abaixo consideram:
-- **Instrutor (referência):** execução fluida, sem pausas didáticas.
-- **Aluno / Curso:** ritmo de aluno em aula presencial, incluindo conferência de medidas, ajuste de máquina e execução cuidadosa *(não inclui eventuais filas/rodízio quando vários alunos compartilham a mesma máquina)*.
+Os tempos abaixo usam duas referências. A do instrutor assume execução fluida, sem pausas didáticas. A do aluno assume o ritmo de uma aula presencial, com conferência de medidas, ajuste de máquina e execução cuidadosa; não entram eventuais filas ou rodízio quando vários alunos dividem a mesma máquina.
+
+---
+
+## Resumo Geral: Luminária Completa
+
+*O fluxo recomendado para o curso usa a Opção 8a (coluna + formão nas pernas), a Opção 5a (meia-esquadria na tampa) e a Opção 1a (circular no kumiko da tampa).*
+
+| Etapa | Descrição | Instrutor (mão na massa) | Aluno (mão na massa) | Secagem (bruta) |
+| :---: | :--- | :---: | :---: | :---: |
+| **1** | Pernas (4 un., Opção 8a) | 1h10 – 1h15 | 2h15 – 2h50 | — |
+| **2** | Travessas Superiores (4 un.) | 0h25 – 0h30 | 0h52 – 1h12 | — |
+| **3** | Travessas Inferiores (4 un.) | 0h30 – 0h36 | 1h04 – 1h28 | — |
+| **4** | Base (1 un. compensado) | 0h13 – 0h17 | 0h30 – 0h42 | — |
+| **5** | Travessas da Tampa (4 un., Opção 5a) | 0h26 – 0h31 | 0h57 – 1h14 | — |
+| **6** | Travessas Kumiko da Lateral (24 un.) | 0h38 – 0h49 | 1h22 – 1h57 | — |
+| **7** | Travessas Kumiko da Tampa (4 un., Opção 1a) | 0h08 – 0h12 | 0h19 – 0h29 | — |
+| **8** | Montagem e Colagem | 0h58 – 1h21 | 2h02 – 3h01 | 2h00 |
+| **9** | Acabamento, Papel e Tampa | 0h45 – 1h00 | 1h32 – 2h18 | 0h15 |
+| **TOTAL** | **Mão na massa (sem secagem)** | **~5h13 – 6h31** | **~10h53 – 15h11** | — |
+| **TOTAL** | **Bruto (Mão na massa + Secagens sem intercalar)** | **~7h28 – 8h46** | **~13h08 – 17h26** | **~2h15** |
+
+### Sugestão de Carga Horária para o Curso Presencial
+Se as secagens forem intercaladas (enquanto uma parte seca nos grampos, o aluno avança na próxima), elas somam só uns 30 a 45 min reais, o que dá algo em torno de 11h30 a 16h00 por aluno, sem contar filas de máquina e demonstrações. Para uma turma de 2 dias (16h = 2 × 8h), atenção: alunos novatos que precisam de supervisão nas máquinas e de pausas para explicação não conseguem fazer tudo do zero, desde a prancha bruta, com folga dentro de 16h.
+
+---
+
+## Planejamento para Curso de 2 Dias (16h): Pré-Preparo do Instrutor
+
+Para caber em 16h absorvendo explicações, supervisão e rodízio nas máquinas, e para tirar dos novatos as operações de maior risco (desempenadeira e o *ripping* de peças estreitas e finas na circular):
+
+| Etapa | O que o instrutor prepara ANTES | O que o aluno faz NA AULA | Tempo economizado / aluno |
+| :--- | :--- | :--- | :---: |
+| **1. Pernas** | Desempeno + desengrosso (`3,6 cm`) + fatiar (`Passos 1–4`) | Desengrosso final (`3,5 cm`), corte `410 mm`, furas, curvas na fita e tambor oscilante | ~25–30 min |
+| **2 e 3. Travessas Sup/Inf** | Desempeno + desengrosso (`14 mm` ou `13 mm`) + ripar larguras (`25` e `65 mm`) | Desengrosso final (se deixar `1 mm`), corte `140 mm`, *dado blade* (rasgo + espigas) | ~40–55 min |
+| **4. Base** | Tira ripada em `153 mm` (ou quadrado pronto) | Rebaixo `6,5 mm` + recorte dos 4 cantos | ~10–13 min |
+| **5. Travessas da Tampa** | Desempeno + desengrosso (`18 mm`) + ripar (`50 mm`) | Cortes em 45°, colagem e chanfro de 10° com gabarito | ~25–31 min |
+| **6 e 7. Varetas Kumiko** | Já entregar no perfil final `7 × 10 mm` (+ sobras para teste) | Corte nos comprimentos (`190`, `120`, `90 mm` 45°), encaixes meia-madeira na *dado* e chanfro | ~40–55 min |
+
+### O que esse pré-preparo muda
+
+O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 30 a 45 min de secagens intercaladas. Dentro das 16h sobram de 4h a 7h para demonstrações didáticas, pausas, supervisão individual nas máquinas e o rodízio da turma sem correria. E os novatos deixam de usar a desempenadeira e de cortar as ripas finas de `9 mm` dos kumikos, que são as operações de maior risco.
 
 ---
 
@@ -25,20 +64,20 @@ Os tempos abaixo consideram:
 | **5** | Desengrosso final das 4 peças até `3,5 cm` | 4 peças (2 lados) | 6 | 12–15 | Garantir secção quadrada exata `35 × 35 mm` nas 4 peças. |
 | **6** | Corte no comprimento final (`41,0 cm`) na circular c/ *miter gauge* | 8 cortes (2 pontas × 4) | 4 | 8–10 | Despontar 1 lado e usar *stop block* a `410 mm` para repetibilidade. |
 | **7** | Marcação das 16 furas (`115 mm` / `48×6,5` e `370 mm` / `25×6,5`, recuo `10 mm`) | 16 furas | 8 | 15–20 | Usar graminho para os `10 mm` acelera e reduz erro. |
-| **8** | Confecção das furas (`10 mm` prof.) — *escolher método abaixo* | 16 furas | — | — | Ver comparativo 8 / 8a / 8b abaixo. |
-| **9** | Marcação das curvas laterais (gabarito) | 8 faces | 3 | 6–8 | **Importante:** riscar as **2 faces** antes de cortar a primeira. |
+| **8** | Confecção das furas (`10 mm` prof.): *escolher método abaixo* | 16 furas | — | — | Ver comparativo 8 / 8a / 8b abaixo. |
+| **9** | Marcação das curvas laterais (gabarito) | 8 faces | 3 | 6–8 | Importante: riscar as 2 faces antes de cortar a primeira. |
 | **10** | Corte das curvas na serra fita (sem retirar o risco) | 8 cortes | 8 | 15–20 | Prender o retalho do 1º corte com fita crepe para dar apoio plano ao cortar a 2ª face. |
 | **11** | Lixar na lixadeira de tambor oscilante até chegar no risco | 8 faces | 10 | 20–30 | Cuidado na transição tangente (`40 mm`) para não criar degrau. |
 
-### Comparativo do Passo 8 — Confecção das 16 furas
+### Comparativo do Passo 8: Confecção das 16 furas
 
 | Opção | Método | Instrutor (min) | Aluno / Curso (min) | Prós e Contras no Curso |
 | :---: | :--- | :---: | :---: | :--- |
 | **8** | **Apenas no formão** | 45–60 | **90–130** | Ensina técnica manual clássica, mas 16 furas cansa bastante o aluno e consome ~2h só nessa etapa. |
-| **8a** | **Furadeira de coluna (broca mais fina c/ stop) + acabamento no formão** | 20–25 | **35–50** | **Melhor equilíbrio didático:** remove ~80% do material rápido e mantém a prática de esquadrejar no formão. |
+| **8a** | **Furadeira de coluna (broca mais fina c/ stop) + acabamento no formão** | 20–25 | **35–50** | Melhor equilíbrio didático: remove cerca de 80% do material rápido e mantém a prática de esquadrejar no formão. |
 | **8b** | **Furadeira horizontal com stops** | 10–15 | **20–30** | Mais rápida e repetitiva; se não arredondar as espigas, somar ~10 min limpando os cantos no formão. |
 
-### Subtotal — Etapa 1 (4 Pernas)
+### Subtotal: Etapa 1 (4 Pernas)
 
 | Cenário escolhido para as furas | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
@@ -46,7 +85,7 @@ Os tempos abaixo consideram:
 | **Opção 8a (coluna + formão)** | ~1h10 – 1h15 | **~2h15 – 2h50** |
 | **Opção 8b (horizontal c/ stops)** | ~1h00 – 1h05 | **~2h00 – 2h30** |
 
-> **Nota para turma:** se houver mais de 1 aluno compartilhando serra fita ou lixadeira de tambor oscilante, considerar **+15 a 25 min** de rodízio nos passos 10 e 11.
+> Nota para a turma: se mais de um aluno dividir a serra fita ou a lixadeira de tambor oscilante, some de 15 a 25 min de rodízio nos passos 10 e 11.
 
 ---
 
@@ -65,15 +104,15 @@ Os tempos abaixo consideram:
 | **5** | Corte no comprimento final (`14,0 cm`) na circular c/ *miter gauge* | 8 cortes (2 pontas × 4) | 3 | 6–8 | Despontar 1 lado e usar *stop block* a `140 mm` (atenção para o retalho não prender entre lâmina e guia). |
 | **6** | Preparação da circular com *dado blade* + troca da tampa de mesa (*insert*) | 1 setup | 5–7 | 10–15 | Montar conjunto para `≥ 10 mm`, conferir aperto e posição da guia/stop. |
 | **7** | Ajuste fino da altura da lâmina em retalho até encaixe perfeito na fura (`6,5 mm`) | 2–3 testes | 3–5 | 6–10 | Testar diretamente nas furas das pernas já prontas; ajustar micro-altura até entrar justo sem forçar. |
-| **8** | Rebaixo das espigas nos 2 lados das 4 peças (1 passada por ponta c/ *miter gauge*) | 8 passadas | 2–3 | 5–8 | **Importante:** manter a mesma face de referência para baixo e usar *stop* para garantir `120 mm` exatos entre ombros. |
+| **8** | Rebaixo das espigas nos 2 lados das 4 peças (1 passada por ponta c/ *miter gauge*) | 8 passadas | 2–3 | 5–8 | Importante: manter a mesma face de referência para baixo e usar *stop* para garantir `120 mm` exatos entre ombros. |
 
-### Subtotal — Etapa 2 (4 Travessas Superiores)
+### Subtotal: Etapa 2 (4 Travessas Superiores)
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
 | **Total Etapa 2** | **~25 – 30 min** | **~52 – 72 min (~1h)** |
 
-> **Dica de otimização do curso:** se outras peças das laterais (ex: travessas inferiores) também tiverem `13 mm` de espessura e espiga de `6,5 mm`, vale agrupar o preparo da *dado blade* (passos 6 e 7) para cortar todas as espigas na mesma configuração de máquina — economizando ~15–25 min por etapa.
+> Dica de otimização: se outras peças laterais, como as travessas inferiores, também tiverem `13 mm` de espessura e espiga de `6,5 mm`, vale agrupar o preparo da *dado blade* (passos 6 e 7) e cortar todas as espigas com a máquina na mesma configuração. Isso economiza de 15 a 25 min por etapa.
 
 ---
 
@@ -96,7 +135,7 @@ Os tempos abaixo consideram:
 | **9** | Rebaixo das espigas nos 2 lados das 4 peças (1 passada por ponta c/ *miter gauge*) | 8 passadas | 2–3 | 5–8 | Manter face correta para baixo e *stop* garantindo `120 mm` entre ombros. |
 | **10** | Remoção da sobra superior da espiga ("orelha") na *dado blade* c/ *miter gauge* | 8 passadas | 2–3 | 5–8 | Mesmo setup de guia/*miter gauge* do passo 9, ajustando apenas a altura/posição para deixar a espiga com `48 mm`. |
 
-### Subtotal — Etapa 3 (4 Travessas Inferiores)
+### Subtotal: Etapa 3 (4 Travessas Inferiores)
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
@@ -118,7 +157,7 @@ Os tempos abaixo consideram:
 | **4** | Rebaixo nas 4 laterais (tupia de mesa ou *dado blade*) deixando `6,5 mm` de lingueta | setup + 4 passadas | 6–7 | 12–17 | Inclui regulagem e teste de encaixe direto no rasgo da travessa inferior (Etapa 3). |
 | **5** | Recorte de `16,5 × 16,5 mm` nos 4 cantos (deixando `120 mm` úteis) | 4 cantos | 3–4 | 8–12 | Pode ser feito na serra fita ou serrote japonês + ajuste fino na hora da pré-montagem (folgas). |
 
-### Subtotal — Etapa 4 (Base)
+### Subtotal: Etapa 4 (Base)
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
@@ -137,17 +176,17 @@ Os tempos abaixo consideram:
 | **2** | Desengrossar face oposta até `18 mm` (`1,8 cm`) | 1 tábua | 4 | 8–10 | Passadas leves no final. |
 | **3** | Desempenar 1 lateral (esquadro 90°) | 1 tábua | 2 | 5 | Conferir esquadro antes de ripar. |
 | **4** | Ripar 4 sarrafos com `50 mm` (`5,0 cm`) de largura na circular | 4 cortes | 3 | 6–8 | Usar guia paralela + *push stick*. |
-| **5** | Corte das pontas em **45°** (`190 mm` externo) — *escolher método abaixo* | 8 cortes | — | — | Ver comparativo 5a / 5b abaixo. |
+| **5** | Corte das pontas em **45°** (`190 mm` externo): *escolher método abaixo* | 8 cortes | — | — | Ver comparativo 5a / 5b abaixo. |
 | **6** | Chanfro do topo em **10°** (tampa já colada) na circular c/ gabarito tipo *raised panel* | setup + 4 passadas | 8–11 | 18–23 | Inclui inclinar lâmina a `10°`, ajustar altura (`50 mm`) e *fence*, testar em retalho e passar os 4 lados no gabarito mantendo mãos longe da lâmina. |
 
-### Comparativo do Passo 5 — Cortes em 45° (8 cortes)
+### Comparativo do Passo 5: Cortes em 45° (8 cortes)
 
 | Opção | Método | Instrutor (min) | Aluno / Curso (min) | Prós e Contras no Curso |
 | :---: | :--- | :---: | :---: | :--- |
 | **5a** | **Serra de meia-esquadria (*miter saw*) com stops** | 6–8 | **14–20** | Mais rápida e intuitiva para o aluno; conferir bem o ângulo de 45° em retalho antes para a moldura fechar sem frestas. |
 | **5b** | **Serra circular com *miter gauge* a 45° e stops** | 9–11 | **18–27** | Junta costuma fechar com mais precisão; usar grampo ou lixa na face do *miter gauge* para a peça não escorregar no corte em ângulo. |
 
-### Subtotal — Etapa 5 (Travessas da Tampa)
+### Subtotal: Etapa 5 (Travessas da Tampa)
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
@@ -158,7 +197,94 @@ Os tempos abaixo consideram:
 
 ---
 
-## Próximas Etapas *(a preencher)*
+## Etapa 6: Travessas Kumiko da Lateral (24 unidades)
 
-- **Etapa 6:** Restante das laterais (travessas intermediárias / filetes do shoji) e miolo da tampa
-- **Etapa 7:** Pré-montagem, colagem (tampa + estrutura), lixamento, papel *shoji* e acabamento
+- **Desenho de referência:** `drawings/06-travessas-kumiko-lateral.pdf`
+- **Peças:** **8 travessas verticais** (`190 × 10 × 7 mm`, 2 por lateral) + **16 travessas horizontais** (`120 × 10 × 7 mm`, 4 por lateral).
+- **Encaixes:** meia-madeira (`7 mm` largura × `5 mm` profundidade) nas 48 pontas + 2 rasgos intermediários em cada travessa vertical (**16 rasgos**).
+- *Recomendação de curso:* preparar **2 a 4 peças extras** para testes da *dado blade* e eventual quebra de sarrafo fino.
+
+| Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| **1** | Desempenar 1 face (referência) | 1 tábua | 3 | 6–8 | Conferir apoio e sentido das fibras. |
+| **2** | Desengrossar face oposta deixando `12 mm` (+2 mm de folga) | 1 tábua | 4 | 8–10 | Deixar sobremetal para estabilizar antes de fatiar fino. |
+| **3** | Desempenar 1 lateral (esquadro 90°) | 1 tábua | 2 | 5 | Conferir esquadro antes de ripar. |
+| **4** | Ripar tiras com `9 mm` (+2 mm de folga) na circular | ~10–14 tiras | 4–5 | 8–12 | Usar *zero-clearance* / *push stick* para tiras finas não caírem na fresta da mesa. |
+| **5** | Desengrosso de todos os lados até medida final `7 × 10 mm` | ~10–14 tiras | 6–8 | 12–18 | Passadas bem leves (ou usar base auxiliar no desengrosso) para não lascar/quebrar peças finas. |
+| **6** | Corte no comprimento final (`8×190 mm` + `16×120 mm`) c/ *miter gauge* e *stop* | 24 peças (+despontes) | 5–7 | 12–16 | Fazer em dois lotes usando *stop block* (`190 mm` e `120 mm`); dá para cortar feixes de 2–4 tiras presas juntas. |
+| **7** | Rebaixo meia-madeira nas pontas (`7 × 5 mm`) na *dado blade* c/ *miter gauge* | setup + 48 pontas | 9–13 | 20–30 | Setup crítico: ajustar *dado* para `7 mm` exatos e altura exatamente na metade (`5 mm`), testando em retalho até fechar faceado. |
+| **8** | 2 rebaixos intermediários nas travessas verticais na *dado blade* c/ *stops* | 2 stops + 16 rasgos | 5–7 | 11–18 | Aproveita a mesma *dado* (`7 × 5 mm`) do passo 7; ajustar *stops* no *miter gauge* para garantir espaçamento exato (`24,5 mm`). |
+
+### Subtotal: Etapa 6 (24 Travessas Kumiko)
+
+| Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
+| :--- | :---: | :---: |
+| **Total Etapa 6** | **~38 – 49 min** | **~1h22 – 1h57** |
+
+---
+
+## Etapa 7: Travessas Kumiko da Tampa (4 unidades)
+
+- **Desenho de referência:** `drawings/07-travessas kumiko tampa.pdf`
+- **Dimensões:** `90 × 10 × 7 mm` (corte em 45° nas pontas), com chanfro superior deixando `4 mm` de topo após a colagem.
+- **Obs.:** usa a mesma vareta `7 × 10 mm` já aparelhada na Etapa 6 (sem tempo extra de desempeno/desengrosso).
+
+| Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| **1** | Corte das pontas em **45°** (`90 mm` externo): *escolher método abaixo* | 8 cortes | — | — | Ver comparativo 1a / 1b abaixo. |
+| **2** | Chanfro superior (`3 mm`, deixando `4 mm` no topo) com *block plane* ou taco de lixa (após colado) | 4 lados | 3–5 | 8–12 | Riscar linha de referência com graminho/lápis nos 4 lados e ir conferindo simetria nos cantos de 45°. |
+
+### Comparativo do Passo 1: Cortes em 45° em peça pequena (`7 × 10 × 90 mm`)
+
+| Opção | Método | Instrutor (min) | Aluno / Curso (min) | Prós e Contras no Curso |
+| :---: | :--- | :---: | :---: | :--- |
+| **1a** | **Serra circular com *miter gauge* (ou sled 45°) e *stop*** | 5–7 | **11–17** | Mais segura e precisa para varetas pequenas de `90 mm`; usar sarrafo de apoio atrás para não lascar a saída. |
+| **1b** | **Serra de meia-esquadria (*miter saw*)** | 5–7 | **12–18** | Exige atenção redobrada e uso de grampo/calço de segurança para a vareta pequena não voar/pular no corte. |
+
+### Subtotal: Etapa 7 (Travessas Kumiko da Tampa)
+
+| Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
+| :--- | :---: | :---: |
+| **Com Opção 1a (circular c/ *miter gauge*)** | **~8 – 12 min** | **~19 – 29 min** |
+| **Com Opção 1b (meia-esquadria)** | **~8 – 12 min** | **~20 – 30 min** |
+
+---
+
+## Etapa 8: Montagem e Colagem
+
+*(Inclui os tempos de secagem/grampos de forma isolada para cálculo bruto; na prática do curso podem ser intercalados com outras etapas).*
+
+| Subconjunto | Passo | Operação | Qtd / Grampos | Instrutor (min) | Aluno / Curso (min) | Secagem / Grampos |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **Corpo (Parte 1)** | **1** | Pré-lixamento de áreas de difícil acesso (travessas e faces internas das pernas) | — | 8–10 | 15–25 | — |
+| **Corpo (Parte 1)** | **2** | Colagem de 2 frames planos (2 pernas + 1 trav. sup + 1 trav. inf cada), conferir esquadro e limpar cola | 4 grampos (2/frame) | 10–15 | 20–30 | **30 min** |
+| **Corpo (Parte 2)** | **3** | Soltar grampos e unir os 2 frames com as travessas restantes + encaixe da Base, esquadro e limpar cola | 4 grampos | 10–15 | 20–30 | **30 min** |
+| **Kumikos Lateral** | **4** | Lixamento de todas as superfícies (exceto face traseira onde vai o papel) | 24 peças | 8–10 | 18–25 | — |
+| **Kumikos Lateral** | **5** | Colagem dos 4 quadros em meia-madeira | 4–8 grampos / lateral | 12–15 | 25–35 | **30 min** |
+| **Tampa (Moldura 45°)** | **6** | Colagem das 4 travessas da tampa em 45° *(antes do chanfro de 10° da Etapa 5)* | cinta / grampos de canto | 5–8 | 12–18 | **30 min*** |
+| **Kumiko Tampo** | **7** | Lixamento + colagem sem grampos, usando apenas fita crepe nos cantos *(antes do chanfro da Etapa 7)* | fita crepe | 5–8 | 12–18 | *(junto com item 6)* |
+
+### Subtotal: Etapa 8 (Montagem e Colagem)
+
+| Cenário | Mão na massa (Instrutor) | Mão na massa (Aluno) | Secagem / Grampos (bruto) |
+| :--- | :---: | :---: | :---: |
+| **Total Etapa 8** | **~58 – 81 min** | **~2h02 – 3h01** | **~2h00** *(4 × 30 min)* |
+
+---
+
+## Etapa 9: Acabamento, Papel e Encaixe da Tampa
+
+| Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Secagem | Observações para o curso |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| **1** | Ajuste final dos 4 quadros de kumiko (+ tampo) com lixadeira ou plaina até entrar com leve pressão | 4 quadros + tampo | 8–12 | 20–30 | — | Testar em cada janela individualmente (numerar os lados). |
+| **2** | Lixamento final de todas as partes visíveis (corpo e tampa) | — | 10–12 | 20–30 | — | Quebrar cantos vivos levemente; ir até grão 220/320. |
+| **3** | Aplicação de óleo e/ou cera nas peças | — | 8–10 | 15–25 | — | Cuidado para não sujar a face traseira dos quadros onde o papel será colado. |
+| **4** | Colagem do papel na traseira dos quadros | 4 quadros (+ tampa) | 8–10 | 15–20 | **10–15 min** | Camada fina de cola para não vazar na frente. |
+| **5** | Recorte do excesso de papel + borrifar água para esticar | 4 quadros (+ tampa) | 5–8 | 10–15 | *(15–20 min passivo)* | Papel enruga ao molhar e estica ao secar naturalmente. |
+| **6** | Encaixe da tampa no corpo (cavilhas simples em 2 cantos com marcadores de cavilha) + fixação dos quadros | 2 cavilhas | 6–8 | 12–18 | — | Usar limitador de profundidade na broca para não varar a tampa. |
+
+### Subtotal: Etapa 9 (Acabamento e Finalização)
+
+| Cenário | Mão na massa (Instrutor) | Mão na massa (Aluno) | Secagem ativa (papel) |
+| :--- | :---: | :---: | :---: |
+| **Total Etapa 9** | **~45 – 60 min** | **~1h32 – 2h18** | **~10 – 15 min** |
