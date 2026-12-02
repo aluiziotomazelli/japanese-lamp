@@ -105,8 +105,60 @@ Os tempos abaixo consideram:
 
 ---
 
+## Etapa 4: Base (1 unidade)
+
+- **Material:** Compensado `15 mm`.
+- **Dimensões:** quadrado de `153 × 153 mm`, com rebaixo nas 4 bordas deixando lingueta de `6,5 mm` e recorte de `16,5 × 16,5 mm` nos 4 cantos (`120 mm` livres entre cantos para encaixe nas pernas).
+
+| Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| **1** | Desempenar/refilar 1 lateral da chapa de compensado | 1 lateral | 1–2 | 3–4 | Passada leve na desempenadeira (ou refilo na circular) para garantir borda reta de referência. |
+| **2** | Fatiar tira com `153 mm` na serra circular | 1 corte | 1–2 | 3–4 | Usar guia paralela + empurrador (*push stick*). |
+| **3** | Esquadrejar 1 ponta e cortar o quadrado (`153 × 153 mm`) na circular c/ *miter gauge* | 2 cortes | 2 | 4–5 | Usar *stop block* no *miter gauge* para garantir o quadrado exato. |
+| **4** | Rebaixo nas 4 laterais (tupia de mesa ou *dado blade*) deixando `6,5 mm` de lingueta | setup + 4 passadas | 6–7 | 12–17 | Inclui regulagem e teste de encaixe direto no rasgo da travessa inferior (Etapa 3). |
+| **5** | Recorte de `16,5 × 16,5 mm` nos 4 cantos (deixando `120 mm` úteis) | 4 cantos | 3–4 | 8–12 | Pode ser feito na serra fita ou serrote japonês + ajuste fino na hora da pré-montagem (folgas). |
+
+### Subtotal — Etapa 4 (Base)
+
+| Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
+| :--- | :---: | :---: |
+| **Total Etapa 4** | **~13 – 17 min** | **~30 – 42 min** |
+
+---
+
+## Etapa 5: Travessas da Tampa (4 unidades)
+
+- **Desenho de referência:** `drawings/05-travessa-da-tampa.pdf`
+- **Dimensões:** `190 × 50 × 18 mm` (corte em 45° nas pontas), com chanfro final de `10°` no topo após colagem (reduzindo a borda externa para `~10 mm`).
+
+| Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| **1** | Desempenar 1 face (referência) | 1 tábua | 3 | 6–8 | Conferir sentido das fibras. |
+| **2** | Desengrossar face oposta até `18 mm` (`1,8 cm`) | 1 tábua | 4 | 8–10 | Passadas leves no final. |
+| **3** | Desempenar 1 lateral (esquadro 90°) | 1 tábua | 2 | 5 | Conferir esquadro antes de ripar. |
+| **4** | Ripar 4 sarrafos com `50 mm` (`5,0 cm`) de largura na circular | 4 cortes | 3 | 6–8 | Usar guia paralela + *push stick*. |
+| **5** | Corte das pontas em **45°** (`190 mm` externo) — *escolher método abaixo* | 8 cortes | — | — | Ver comparativo 5a / 5b abaixo. |
+| **6** | Chanfro do topo em **10°** (tampa já colada) na circular c/ gabarito tipo *raised panel* | setup + 4 passadas | 8–11 | 18–23 | Inclui inclinar lâmina a `10°`, ajustar altura (`50 mm`) e *fence*, testar em retalho e passar os 4 lados no gabarito mantendo mãos longe da lâmina. |
+
+### Comparativo do Passo 5 — Cortes em 45° (8 cortes)
+
+| Opção | Método | Instrutor (min) | Aluno / Curso (min) | Prós e Contras no Curso |
+| :---: | :--- | :---: | :---: | :--- |
+| **5a** | **Serra de meia-esquadria (*miter saw*) com stops** | 6–8 | **14–20** | Mais rápida e intuitiva para o aluno; conferir bem o ângulo de 45° em retalho antes para a moldura fechar sem frestas. |
+| **5b** | **Serra circular com *miter gauge* a 45° e stops** | 9–11 | **18–27** | Junta costuma fechar com mais precisão; usar grampo ou lixa na face do *miter gauge* para a peça não escorregar no corte em ângulo. |
+
+### Subtotal — Etapa 5 (Travessas da Tampa)
+
+| Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
+| :--- | :---: | :---: |
+| **Com Opção 5a (meia-esquadria)** | **~26 – 31 min** | **~57 – 74 min (~1h05)** |
+| **Com Opção 5b (circular c/ *miter gauge*)** | **~29 – 34 min** | **~1h01 – 1h21** |
+
+> *(Nota: o tempo da colagem da moldura da tampa antes do passo 6 será contabilizado na etapa de Montagem).*
+
+---
+
 ## Próximas Etapas *(a preencher)*
 
-- **Etapa 4:** Restante das laterais (travessas intermediárias / filetes do shoji)
-- **Etapa 5:** Base e Tampa
-- **Etapa 6:** Pré-montagem, lixamento, colagem e papel *shoji* / acabamento
+- **Etapa 6:** Restante das laterais (travessas intermediárias / filetes do shoji) e miolo da tampa
+- **Etapa 7:** Pré-montagem, colagem (tampa + estrutura), lixamento, papel *shoji* e acabamento
