@@ -8,24 +8,26 @@ Os tempos abaixo usam duas referências. A do instrutor assume execução fluida
 
 ## Resumo Geral: Luminária Completa
 
+> Os tempos deste resumo consideram a luminária feita do zero, em todas as etapas, sem pré-preparo do instrutor. O cenário de 2 dias com pré-preparo está no tópico seguinte.
+
 *O fluxo recomendado para o curso usa a Opção 8a (coluna + formão nas pernas), a Opção 5a (meia-esquadria na tampa) e a Opção 1a (circular no kumiko da tampa).*
 
-| Etapa | Descrição | Instrutor (mão na massa) | Aluno (mão na massa) | Secagem (bruta) |
+| Etapa | Descrição | Instrutor (execução total) | Aluno (execução total) | Secagem (bruta) |
 | :---: | :--- | :---: | :---: | :---: |
 | **1** | Pernas (4 un., Opção 8a) | 1h10 – 1h15 | 2h15 – 2h50 | — |
-| **2** | Travessas Superiores (4 un.) | 0h25 – 0h30 | 0h52 – 1h12 | — |
-| **3** | Travessas Inferiores (4 un.) | 0h30 – 0h36 | 1h04 – 1h28 | — |
+| **2** | Travessas Superiores + preparo das Inferiores | 0h34 – 0h39 | 1h11 – 1h35 | — |
+| **3** | Travessas Inferiores (4 un., preparo já feito) | 0h21 – 0h27 | 0h45 – 1h07 | — |
 | **4** | Base (1 un. compensado) | 0h13 – 0h17 | 0h30 – 0h42 | — |
 | **5** | Travessas da Tampa (4 un., Opção 5a) | 0h26 – 0h31 | 0h57 – 1h14 | — |
 | **6** | Travessas Kumiko da Lateral (24 un.) | 0h38 – 0h49 | 1h22 – 1h57 | — |
 | **7** | Travessas Kumiko da Tampa (4 un., Opção 1a) | 0h08 – 0h12 | 0h19 – 0h29 | — |
 | **8** | Montagem e Colagem | 0h58 – 1h21 | 2h02 – 3h01 | 2h00 |
 | **9** | Acabamento, Papel e Tampa | 0h45 – 1h00 | 1h32 – 2h18 | 0h15 |
-| **TOTAL** | **Mão na massa (sem secagem)** | **~5h13 – 6h31** | **~10h53 – 15h11** | — |
-| **TOTAL** | **Bruto (Mão na massa + Secagens sem intercalar)** | **~7h28 – 8h46** | **~13h08 – 17h26** | **~2h15** |
+| **TOTAL** | **Execução total (sem secagem)** | **~5h13 – 6h31** | **~10h53 – 15h13** | — |
+| **TOTAL** | **Bruto (execução total + secagens sem intercalar)** | **~7h28 – 8h46** | **~13h08 – 17h28** | **~2h15** |
 
 ### Sugestão de Carga Horária para o Curso Presencial
-Se as secagens forem intercaladas (enquanto uma parte seca nos grampos, o aluno avança na próxima), elas somam só uns 30 a 45 min reais, o que dá algo em torno de 11h30 a 16h00 por aluno, sem contar filas de máquina e demonstrações. Para uma turma de 2 dias (16h = 2 × 8h), atenção: alunos novatos que precisam de supervisão nas máquinas e de pausas para explicação não conseguem fazer tudo do zero, desde a prancha bruta, com folga dentro de 16h.
+Se as secagens forem intercaladas (enquanto uma parte seca nos grampos, o aluno avança na próxima), elas somam só uns 30 a 45 min reais, o que dá algo em torno de 11h30 a 16h00 por aluno, sem contar filas de máquina e demonstrações. Para uma turma de 2 dias (16h = 2 × 8h), atenção: se todos os alunos precisarem de supervisão em todas as etapas de máquina, além de pausas e explicações sobre o uso delas, o tempo fica curto para 16h.
 
 ---
 
@@ -33,7 +35,7 @@ Se as secagens forem intercaladas (enquanto uma parte seca nos grampos, o aluno 
 
 Para caber em 16h absorvendo explicações, supervisão e rodízio nas máquinas, e para tirar dos novatos as operações de maior risco (desempenadeira e o *ripping* de peças estreitas e finas na circular):
 
-| Etapa | O que o instrutor prepara ANTES | O que o aluno faz NA AULA | Tempo economizado / aluno |
+| Etapa | O que fica preparado ANTES | O que o aluno faz NA AULA | Tempo economizado / aluno |
 | :--- | :--- | :--- | :---: |
 | **1. Pernas** | Desempeno + desengrosso (`3,6 cm`) + fatiar (`Passos 1–4`) | Desengrosso final (`3,5 cm`), corte `410 mm`, furas, curvas na fita e tambor oscilante | ~25–30 min |
 | **2 e 3. Travessas Sup/Inf** | Desempeno + desengrosso (`14 mm` ou `13 mm`) + ripar larguras (`25` e `65 mm`) | Desengrosso final (se deixar `1 mm`), corte `140 mm`, *dado blade* (rasgo + espigas) | ~40–55 min |
@@ -43,7 +45,7 @@ Para caber em 16h absorvendo explicações, supervisão e rodízio nas máquinas
 
 ### O que esse pré-preparo muda
 
-O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 30 a 45 min de secagens intercaladas. Dentro das 16h sobram de 4h a 7h para demonstrações didáticas, pausas, supervisão individual nas máquinas e o rodízio da turma sem correria. E os novatos deixam de usar a desempenadeira e de cortar as ripas finas de `9 mm` dos kumikos, que são as operações de maior risco.
+O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 30 a 45 min de secagens intercaladas. Dentro das 16h sobram de 4h a 7h para demonstrações didáticas, pausas, supervisão individual nas máquinas e o rodízio da turma sem correria.
 
 ---
 
@@ -94,12 +96,13 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 - **Desenho de referência:** [drawings/02-travessa-superior.pdf](drawings/02-travessa-superior.pdf)
 - **Dimensões finais:** `140 × 25 × 13 mm` (`120 mm` entre ombros).
 - **Espigas:** rebaixo em apenas 1 face (espiga de `6,5 mm` de espessura × `10 mm` de comprimento) nas duas pontas (**8 rebaixos no total**).
+- **Premissa do curso:** as travessas superiores e inferiores são preparadas juntas, na mesma espessura de `13 mm`. Os passos 1 a 3 já incluem o preparo das duas tábuas.
 
 | Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| **1** | Desempenar 1 face (referência) | 1 tábua | 3 | 6–8 | Conferir sentido das fibras; se a peça for fina/curta, usar *push blocks*. |
-| **2** | Desengrossar face oposta até `1,3 cm` (`13 mm`) | 1 tábua | 4 | 8–10 | Passadas leves no final para evitar *snipe* em peça fina. |
-| **3** | Desempenar 1 lateral (esquadro 90°) | 1 tábua | 2 | 5 | Conferir esquadro antes de fatiar. |
+| **1** | Desempenar 1 face (referência) nas 2 tábuas (superior e inferior) | 2 tábuas | 6 | 12–16 | Conferir sentido das fibras; se a peça for fina/curta, usar *push blocks*. |
+| **2** | Desengrossar face oposta até `1,3 cm` (`13 mm`) nas 2 tábuas | 2 tábuas | 8 | 16–20 | Passadas leves no final para evitar *snipe* em peça fina. |
+| **3** | Desempenar 1 lateral (esquadro 90°) nas 2 tábuas | 2 tábuas | 4 | 10 | Conferir esquadro antes de fatiar. |
 | **4** | Fatiar 4 sarrafos de `2,5 cm` (`25 mm`) na serra circular | 4 cortes | 3 | 6–8 | Usar guia paralela + *push stick*. |
 | **5** | Corte no comprimento final (`14,0 cm`) na circular c/ *miter gauge* | 8 cortes (2 pontas × 4) | 3 | 6–8 | Despontar 1 lado e usar *stop block* a `140 mm` (atenção para o retalho não prender entre lâmina e guia). |
 | **6** | Preparação da circular com *dado blade* + troca da tampa de mesa (*insert*) | 1 setup | 5–7 | 10–15 | Montar conjunto para `≥ 10 mm`, conferir aperto e posição da guia/stop. |
@@ -110,9 +113,9 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
-| **Total Etapa 2** | **~25 – 30 min** | **~52 – 72 min (~1h)** |
+| **Total Etapa 2 (já com o preparo das inferiores)** | **~34 – 39 min** | **~1h11 – 1h35** |
 
-> Dica de otimização: se outras peças laterais, como as travessas inferiores, também tiverem `13 mm` de espessura e espiga de `6,5 mm`, vale agrupar o preparo da *dado blade* (passos 6 e 7) e cortar todas as espigas com a máquina na mesma configuração. Isso economiza de 15 a 25 min por etapa.
+> Premissa: as tábuas das travessas superiores e inferiores são preparadas juntas, na mesma espessura de `13 mm`. Por isso o preparo aparece uma vez só, na Etapa 2, e a Etapa 3 começa com as peças já aparelhadas.
 
 ---
 
@@ -122,25 +125,23 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 - **Dimensões finais:** `140 × 65 × 13 mm` (`120 mm` entre ombros).
 - **Detalhes:** rasgo longitudinal para a base (`6,5 × 6,5 mm`, a `48 mm` da base) + espigas de `48 × 10 × 6,5 mm` com remoção da sobra superior ("orelha" de `17 mm` acima da fura).
 
+> O preparo das tábuas (desempeno, desengrosso a `13 mm` e lateral de referência) já foi feito na Etapa 2. Aqui ficam só o fatiamento em `65 mm`, o corte de `140 mm` e os trabalhos na *dado blade*.
+
 | Passo | Operação | Qtd | Instrutor (min) | Aluno / Curso (min) | Observações para o curso |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| **1** | Desempenar 1 face (referência) | 1 tábua | 3 | 6–8 | Se fizer junto com a Etapa 2 (mesma espessura `13 mm`), este tempo é zerado. |
-| **2** | Desengrossar face oposta até `1,3 cm` (`13 mm`) | 1 tábua | 4 | 8–10 | Mesma espessura das travessas superiores; ideal desengrossar juntas. |
-| **3** | Desempenar 1 lateral (esquadro 90°) | 1 tábua | 2 | 5 | Conferir esquadro antes de fatiar. |
-| **4** | Fatiar 4 peças de `6,5 cm` (`65 mm`) na serra circular | 4 cortes | 3 | 6–8 | Usar guia paralela + *push stick*. |
-| **5** | Corte no comprimento final (`14,0 cm`) na circular c/ *miter gauge* | 8 cortes (2 pontas × 4) | 3 | 6–8 | Usar *stop block* a `140 mm` (mesma medida das travessas superiores). |
-| **6** | Preparação da circular com *dado blade* de `6,5 mm` | 1 setup | 5–7 | 10–15 | Ajustar calços (*shims*) para `6,5 mm` exatos e altura de `6,5 mm` + guia paralela a `48 mm`. |
-| **7** | Rasgo longitudinal da base nas 4 peças | 4 passadas | 2 | 5–8 | Atenção para passar todas com a mesma face de referência contra a guia e usar *featherboard* / *push block*. |
-| **8** | Reajuste da *dado blade* e altura para espessura das espigas (`6,5 mm`) | 1 setup + testes | 4–6 | 8–12 | Ajustar largura/stop para `10 mm` de comprimento de espiga e testar encaixe na fura da perna. |
-| **9** | Rebaixo das espigas nos 2 lados das 4 peças (1 passada por ponta c/ *miter gauge*) | 8 passadas | 2–3 | 5–8 | Manter face correta para baixo e *stop* garantindo `120 mm` entre ombros. |
-| **10** | Remoção da sobra superior da espiga ("orelha") na *dado blade* c/ *miter gauge* | 8 passadas | 2–3 | 5–8 | Mesmo setup de guia/*miter gauge* do passo 9, ajustando apenas a altura/posição para deixar a espiga com `48 mm`. |
+| **1** | Fatiar 4 peças de `6,5 cm` (`65 mm`) na serra circular | 4 cortes | 3 | 6–8 | Usar guia paralela + *push stick*. |
+| **2** | Corte no comprimento final (`14,0 cm`) na circular c/ *miter gauge* | 8 cortes (2 pontas × 4) | 3 | 6–8 | Usar *stop block* a `140 mm` (mesma medida das travessas superiores). |
+| **3** | Preparação da circular com *dado blade* de `6,5 mm` | 1 setup | 5–7 | 10–15 | Ajustar calços (*shims*) para `6,5 mm` exatos e altura de `6,5 mm` + guia paralela a `48 mm`. |
+| **4** | Rasgo longitudinal da base nas 4 peças | 4 passadas | 2 | 5–8 | Atenção para passar todas com a mesma face de referência contra a guia e usar *featherboard* / *push block*. |
+| **5** | Reajuste da *dado blade* e altura para espessura das espigas (`6,5 mm`) | 1 setup + testes | 4–6 | 8–12 | Ajustar largura/stop para `10 mm` de comprimento de espiga e testar encaixe na fura da perna. |
+| **6** | Rebaixo das espigas nos 2 lados das 4 peças (1 passada por ponta c/ *miter gauge*) | 8 passadas | 2–3 | 5–8 | Manter face correta para baixo e *stop* garantindo `120 mm` entre ombros. |
+| **7** | Remoção da sobra superior da espiga ("orelha") na *dado blade* c/ *miter gauge* | 8 passadas | 2–3 | 5–8 | Mesmo setup de guia/*miter gauge* do passo 6, ajustando apenas a altura/posição para retirar a orelha. |
 
 ### Subtotal: Etapa 3 (4 Travessas Inferiores)
 
 | Cenário | Tempo Instrutor | Tempo Aluno (1 bancada) |
 | :--- | :---: | :---: |
-| **Total Etapa 3 (isolada)** | **~30 – 36 min** | **~1h04 – 1h28** |
-| **Se aproveitar preparo de `13 mm` e cortes de `140 mm` da Etapa 2** | **~20 – 25 min** | **~45 – 60 min** |
+| **Total Etapa 3 (preparo das tábuas já feito na Etapa 2)** | **~21 – 27 min** | **~45 – 67 min** |
 
 ---
 
@@ -202,6 +203,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 - **Desenho de referência:** [drawings/06-travessas-kumiko-lateral.pdf](drawings/06-travessas-kumiko-lateral.pdf)
 - **Peças:** **8 travessas verticais** (`190 × 10 × 7 mm`, 2 por lateral) + **16 travessas horizontais** (`120 × 10 × 7 mm`, 4 por lateral).
+- **Metragem linear:** `8 × 190 mm + 16 × 120 mm` (lateral) + `4 × 90 mm` (tampa, Etapa 7) = **3.800 mm (3,80 m)** de perfil `7 × 10 mm` para as 28 peças. Some a isso as 2 a 4 peças extras de teste recomendadas mais abaixo.
 - **Encaixes:** meia-madeira (`7 mm` largura × `5 mm` profundidade) nas 48 pontas + 2 rasgos intermediários em cada travessa vertical (**16 rasgos**).
 - *Recomendação de curso:* preparar **2 a 4 peças extras** para testes da *dado blade* e eventual quebra de sarrafo fino.
 
@@ -240,7 +242,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 | Opção | Método | Instrutor (min) | Aluno / Curso (min) | Prós e Contras no Curso |
 | :---: | :--- | :---: | :---: | :--- |
 | **1a** | **Serra circular com *miter gauge* (ou sled 45°) e *stop*** | 5–7 | **11–17** | Mais segura e precisa para varetas pequenas de `90 mm`; usar sarrafo de apoio atrás para não lascar a saída. |
-| **1b** | **Serra de meia-esquadria (*miter saw*)** | 5–7 | **12–18** | Exige atenção redobrada e uso de grampo/calço de segurança para a vareta pequena não voar/pular no corte. |
+| **1b** | **Serra de meia-esquadria (*miter saw*)** | 5–7 | **12–18** | Exige atenção redobrada e uso de grampo/calço de segurança para a vareta pequena não voar/pular no corte. Ao terminar, mantenha o cabeçote abaixado, desligue e espere o freio parar a lâmina antes de subir. A rotina é: liga, espera acelerar, corta, desliga com a lâmina abaixada, espera o freio atuar e só então sobe. |
 
 ### Subtotal: Etapa 7 (Travessas Kumiko da Tampa)
 
@@ -265,6 +267,10 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 | **Tampa (Moldura 45°)** | **6** | Colagem das 4 travessas da tampa em 45° *(antes do chanfro de 10° da Etapa 5)* | cinta / grampos de canto | 5–8 | 12–18 | **30 min*** |
 | **Kumiko Tampo** | **7** | Lixamento + colagem sem grampos, usando apenas fita crepe nos cantos *(antes do chanfro da Etapa 7)* | fita crepe | 5–8 | 12–18 | *(junto com item 6)* |
 
+Na colagem dos quadros de kumiko (item 5), não precisa de grampo de metal tipo sargento. Grampo pequeno de plástico dá conta.
+
+Na moldura da tampa (item 6), se houver biscoiteira, a colagem pode ser feita com 4 grampos T comuns, sem precisar de grampo de moldura. Só com fita também é possível colar.
+
 ### Subtotal: Etapa 8 (Montagem e Colagem)
 
 | Cenário | Mão na massa (Instrutor) | Mão na massa (Aluno) | Secagem / Grampos (bruto) |
@@ -283,6 +289,8 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 | **4** | Colagem do papel na traseira dos quadros | 4 quadros (+ tampa) | 8–10 | 15–20 | **10–15 min** | Camada fina de cola para não vazar na frente. |
 | **5** | Recorte do excesso de papel + borrifar água para esticar | 4 quadros (+ tampa) | 5–8 | 10–15 | *(15–20 min passivo)* | Papel enruga ao molhar e estica ao secar naturalmente. |
 | **6** | Encaixe da tampa no corpo (cavilhas simples em 2 cantos com marcadores de cavilha) + fixação dos quadros | 2 cavilhas | 6–8 | 12–18 | — | Usar limitador de profundidade na broca para não varar a tampa. |
+
+> Sobre o encaixe da tampa (Passo 6): o encaixe ideal do topo das pernas à tampa em meia-esquadria seria uma espiga dupla em cada pé, com cada espiga encaixando em um dos lados da junção de meia-esquadria. É um encaixe demorado e eu mesmo não o uso nas luminárias que faço; uso cavilhas de `6 mm` em duas pernas ou nas quatro. Se a ênfase do curso for encaixes orientais, dá para fazer a espiga dupla, mas aí teríamos de adiantar mais etapas, como já sugerido no início do estudo.
 
 ### Subtotal: Etapa 9 (Acabamento e Finalização)
 
