@@ -136,7 +136,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 1: Pernas (4 unidades)
 
-- **Desenho de referência:** `drawings/01-pes.pdf`
+- **Desenho de referência:** [drawings/01-pes.pdf](drawings/01-pes.pdf)
 - **Dimensões finais:** `410 × 35 × 35 mm` na base, reduzindo para `26 × 26 mm` acima da curva.
 - **Furas:** 4 furas por perna (**16 furas no total**), com `6,5 mm` de largura e `10 mm` de profundidade (`48 mm` na inferior, `25 mm` na superior, recuo de `10 mm`).
 - **Curvas:** 2 faces externas por perna (**8 faces no total**).
@@ -279,7 +279,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 2: Travessas Superiores (4 unidades)
 
-- **Desenho de referência:** `drawings/02-travessa-superior.pdf`
+- **Desenho de referência:** [drawings/02-travessa-superior.pdf](drawings/02-travessa-superior.pdf)
 - **Dimensões finais:** `140 × 25 × 13 mm` (`120 mm` entre ombros).
 - **Espigas:** rebaixo em apenas 1 face (espiga de `6,5 mm` de espessura × `10 mm` de comprimento) nas duas pontas (**8 rebaixos no total**).
 
@@ -362,7 +362,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 3: Travessas Inferiores (4 unidades)
 
-- **Desenho de referência:** `drawings/03-travessa-inferior.pdf`
+- **Desenho de referência:** [drawings/03-travessa-inferior.pdf](drawings/03-travessa-inferior.pdf)
 - **Dimensões finais:** `140 × 65 × 13 mm` (`120 mm` entre ombros).
 - **Detalhes:** rasgo longitudinal para a base (`6,5 × 6,5 mm`, a `48 mm` da base) + espigas de `48 × 10 × 6,5 mm` com remoção da sobra superior ("orelha" de `17 mm` acima da fura).
 
@@ -464,6 +464,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 4: Base (1 unidade)
 
+- **Desenho de referência:** [drawings/04-base.pdf](drawings/04-base.pdf)
 - **Material:** Compensado `15 mm`.
 - **Dimensões:** quadrado de `153 × 153 mm`, com rebaixo nas 4 bordas deixando lingueta de `6,5 mm` e recorte de `16,5 × 16,5 mm` nos 4 cantos (`120 mm` livres entre cantos para encaixe nas pernas).
 
@@ -520,7 +521,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 5: Travessas da Tampa (4 unidades)
 
-- **Desenho de referência:** `drawings/05-travessa-da-tampa.pdf`
+- **Desenho de referência:** [drawings/05-travessa-da-tampa.pdf](drawings/05-travessa-da-tampa.pdf)
 - **Dimensões:** `190 × 50 × 18 mm` (corte em 45° nas pontas), com chanfro final de `10°` no topo após colagem (reduzindo a borda externa para `~10 mm`).
 
 **Passo: 1**
@@ -608,7 +609,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 6: Travessas Kumiko da Lateral (24 unidades)
 
-- **Desenho de referência:** `drawings/06-travessas-kumiko-lateral.pdf`
+- **Desenho de referência:** [drawings/06-travessas-kumiko-lateral.pdf](drawings/06-travessas-kumiko-lateral.pdf)
 - **Peças:** **8 travessas verticais** (`190 × 10 × 7 mm`, 2 por lateral) + **16 travessas horizontais** (`120 × 10 × 7 mm`, 4 por lateral).
 - **Encaixes:** meia-madeira (`7 mm` largura × `5 mm` profundidade) nas 48 pontas + 2 rasgos intermediários em cada travessa vertical (**16 rasgos**).
 - *Recomendação de curso:* preparar **2 a 4 peças extras** para testes da *dado blade* e eventual quebra de sarrafo fino.
@@ -690,7 +691,7 @@ O tempo de bancada e máquina do aluno cai para cerca de 8h30 a 11h30, mais uns 
 
 ## Etapa 7: Travessas Kumiko da Tampa (4 unidades)
 
-- **Desenho de referência:** `drawings/07-travessas kumiko tampa.pdf`
+- **Desenho de referência:** [drawings/07-travessas kumiko tampa.pdf](drawings/07-travessas%20kumiko%20tampa.pdf)
 - **Dimensões:** `90 × 10 × 7 mm` (corte em 45° nas pontas), com chanfro superior deixando `4 mm` de topo após a colagem.
 - **Obs.:** usa a mesma vareta `7 × 10 mm` já aparelhada na Etapa 6 (sem tempo extra de desempeno/desengrosso).
 
