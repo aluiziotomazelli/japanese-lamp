@@ -1,0 +1,6 @@
+# FreeCAD backups
+*.FCBak
+*.FCStd[0-9]*
+
+# SketchUp backups
+*.skb
