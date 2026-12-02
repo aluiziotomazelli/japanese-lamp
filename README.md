@@ -17,6 +17,10 @@ O curso é planejado para 2 dias (16h), com pré-preparo do instrutor. Com isso,
 
 Os documentos trazem o detalhamento por etapa, os tempos e os desenhos de referência.
 
+## Desenhos 3D
+
+A pasta [`3D-drawings/`](3D-drawings/) reúne os arquivos de desenho em 3D. O `japanese-lamp.FCStd` é o arquivo FreeCAD de onde saíram os desenhos técnicos, com todas as peças desenhadas, mas ainda sem a montagem. O `japanese-lamp.skp` é o modelo completo e montado, em formato SketchUp.
+
 ## Versão
 
 Versão atual: 0.1.0. Veja o [changelog](CHANGELOG.md).
